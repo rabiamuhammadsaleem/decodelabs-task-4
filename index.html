@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup | Blog Application</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="flex items-center justify-center min-h-screen">
+
+  <div class="glass max-w-md w-full p-8 rounded-2xl" id="signupForm">
+    <h2 class="text-3xl font-bold mb-6 text-center">Create Account</h2>
+
+    <!-- Username Field -->
+    <label class="block mb-2">
+      <span class="block mb-1">Username <span class="text-red-500">*</span></span>
+      <input type="text" id="signup-username" placeholder="Your username" autocomplete="off"
+        class="w-full p-3 rounded-lg bg-transparent border" />
+      <div class="error-message text-red-500 text-sm mt-1 hidden" id="usernameError"></div>
+    </label>
+
+    <!-- Email Field -->
+    <label class="block mb-2">
+      <span class="block mb-1">Email <span class="text-red-500">*</span></span>
+      <input type="email" id="signup-email" placeholder="Your email" autocomplete="off"
+        class="w-full p-3 rounded-lg bg-transparent border" />
+      <div class="error-message text-red-500 text-sm mt-1 hidden" id="emailError"></div>
+    </label>
+
+    <!-- Password Field -->
+    <label class="block mb-2 relative">
+      <span class="block mb-1">Password <span class="text-red-500">*</span></span>
+      <div class="relative">
+        <input type="password" id="signup-password" placeholder="Your password" autocomplete="new-password"
+          class="w-full p-3 pr-12 rounded-lg bg-transparent border" />
+        <button type="button" id="togglesignupPassword"
+          class="absolute right-3 top-1/2 transform -translate-y-1/2 text-lg bg-transparent border-none">
+          <i class="fa-solid fa-eye" id="signupEyeIcon"></i>
+        </button>
+      </div>
+      <div class="error-message text-red-500 text-sm mt-1 hidden" id="passwordError"></div>
+      <div class="text-gray-500 text-xs mt-1" id="passwordHint">Password must be at least 6 characters with 1 number</div>
+    </label>
+
+    <!-- Success Message -->
+    <div class="success-message text-green-600 text-sm text-center mb-3 hidden" id="successMsg">
+      ✓ All fields valid! Click Sign Up to create account.
+    </div>
+
+    <button id="signup-btn" class="w-full py-3 rounded-xl font-semibold">
+      Sign Up
+    </button>
+
+    <p class="mt-6 text-center text-sm">
+      Already have an account?
+      <a href="login.html" class="underline font-semibold">Login here</a>
+    </p>
+  </div>
+
+  <div class="loader-overlay" id="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
