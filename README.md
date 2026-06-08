@@ -1,12 +1,18 @@
 # 📝 Project 4: Form Design & Validation
-
-> A complete user authentication and blog management system with real-time form validation using JavaScript. Built for DecodeLabs Internship Task.
+ A complete user authentication and blog management system with real-time form validation using JavaScript. Built for DecodeLabs Internship Task.
 
 ---
 
 ## 🎯 Project Overview
 
 This project demonstrates **form handling, input validation, and dynamic error/success messages** using JavaScript. It includes a complete user authentication system (Signup/Login) and blog management features with Supabase backend.
+
+---
+
+## 🎯 🔄 Live Demo
+🌐 Live Demo URL: 
+  
+    https://decodelabs-task-4.vercel.app/
 
 ---
 
@@ -153,19 +159,3 @@ Update app.js with your credentials:
 javascript
 const supabaseUrl = "your-supabase-url";
 const supabaseKey = "your-supabase-anon-key";
-
-
-🔄 Live Demo
-🌐 Live Demo URL: 
-https://rabiamuhammadsaleem.github.io/decodelabs-task-4/
-To enable GitHub Pages:
-
-Go to repository Settings
-
-Navigate to Pages section
-
-Select branch: main and folder: / (root)
-
-Click Save
-
-Wait 2-5 minutes for deployment,
